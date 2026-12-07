@@ -1,0 +1,12 @@
+{
+  "name": "twinport",
+  "version": "0.0.1",
+  "description": "Migrate React Native apps to SwiftUI screen by screen, with automated proof each screen is identical.",
+  "author": {
+    "name": "Parham Zare"
+  },
+  "homepage": "https://github.com/ParhamZare/twinport",
+  "repository": "https://github.com/ParhamZare/twinport",
+  "license": "MIT",
+  "keywords": ["react-native", "swiftui", "ios", "migration", "agents", "parity-testing"]
+}
